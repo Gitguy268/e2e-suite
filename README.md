@@ -16,11 +16,8 @@
 
 Each test serves an app's existing build on a free port, opens it in headless Chromium, checks the title or a key element, does one real interaction, checks that it changed something, and fails on any uncaught JavaScript error. The last full run, its notes per app and what changed are in [FINDINGS.md](FINDINGS.md).
 
-<!-- live-links -->
 **Project page:** [gitguy268.github.io/e2e-suite](https://gitguy268.github.io/e2e-suite/) · [e2e-suite.vercel.app](https://e2e-suite.vercel.app)
-<!-- /live-links -->
 
-<!-- run-steps:start -->
 ## Run it locally, step by step
 
 1. **Install [Node.js](https://nodejs.org) 22** or newer, and Python 3 (several apps are served with `python3 -m http.server`).
@@ -50,7 +47,6 @@ Each test serves an app's existing build on a free port, opens it in headless Ch
    ```
 
    Results go to `.e2e/results.txt`, with a log and a trace per app in `.e2e/`.
-<!-- run-steps:end -->
 
 ## What it tests
 
